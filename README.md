@@ -4,4 +4,4 @@ Repositório dedicado a projetos e exercícios desenvolvidos durante meus estudo
 
 Aqui você encontrará principalmente conteúdos relacionados à lógica de programação, algoritmos e desenvolvimento de software.
 
-<img src="./assets/meme.gif" width="100%"/>
+<img src="./assets/meme.gif"/>
