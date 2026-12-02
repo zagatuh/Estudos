@@ -4,4 +4,4 @@ Repositório dedicado a projetos e exercícios desenvolvidos durante meus estudo
 
 Aqui você encontrará principalmente conteúdos relacionados à lógica de programação, algoritmos e desenvolvimento de software.
 
-<img src="https://www.tumblr.com/spacetalin/164823474574"/>
+<img src="./assets/banner.gif" width="100%"/>
