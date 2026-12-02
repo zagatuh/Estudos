@@ -1,7 +1,7 @@
 # Estudos
 
-Repositório dedicado a projetos e exercícios desenvolvidos durante meus estudos na faculdade e por conta própria.
+##Repositório para estudos da faculdade ou/e em casa.
 
-Aqui você encontrará principalmente conteúdos relacionados à lógica de programação, algoritmos e desenvolvimento de software.
+Provavelmente só vai ter lógica e algoritmos... e estruturas de dados
 
 <img src="./assets/meme.gif"/>
